@@ -1,0 +1,92 @@
+{
+  "Network Intrusion": {
+    "raw_shape": [
+      331125,
+      80
+    ],
+    "active_shape": [
+      60000,
+      80
+    ],
+    "repeated_header_rows_removed": 25,
+    "question_marks_replaced": 0,
+    "sampled": true,
+    "missing_total": 350,
+    "inf_total": 758,
+    "duplicate_count": 6,
+    "constant_cols_count": 8,
+    "n_features": 78,
+    "class_counts": {
+      "Benign": 43136,
+      "Infilteration": 16864
+    },
+    "class_pct": {
+      "Benign": 71.89,
+      "Infilteration": 28.11
+    },
+    "class_names": [
+      "Benign",
+      "Infilteration"
+    ]
+  },
+  "Web Phishing": {
+    "raw_shape": [
+      11430,
+      89
+    ],
+    "active_shape": [
+      11430,
+      89
+    ],
+    "repeated_header_rows_removed": 0,
+    "question_marks_replaced": 0,
+    "sampled": false,
+    "missing_total": 0,
+    "inf_total": 0,
+    "duplicate_count": 0,
+    "constant_cols_count": 6,
+    "n_features": 87,
+    "class_counts": {
+      "legitimate": 5715,
+      "phishing": 5715
+    },
+    "class_pct": {
+      "legitimate": 50.0,
+      "phishing": 50.0
+    },
+    "class_names": [
+      "legitimate",
+      "phishing"
+    ]
+  },
+  "Android Malware": {
+    "raw_shape": [
+      15036,
+      216
+    ],
+    "active_shape": [
+      15036,
+      216
+    ],
+    "repeated_header_rows_removed": 0,
+    "question_marks_replaced": 5,
+    "sampled": false,
+    "missing_total": 5,
+    "inf_total": 0,
+    "duplicate_count": 7775,
+    "constant_cols_count": 0,
+    "n_features": 215,
+    "class_counts": {
+      "B": 9476,
+      "S": 5560
+    },
+    "class_pct": {
+      "B": 63.02,
+      "S": 36.98
+    },
+    "class_names": [
+      "B",
+      "S"
+    ]
+  }
+}

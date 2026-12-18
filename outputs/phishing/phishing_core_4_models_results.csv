@@ -1,0 +1,5 @@
+Dataset,Model,Model_Family,Scaled,Is_Primary,Train_Accuracy,Test_Accuracy,Overfit_Gap,Precision,Recall,F1_Score,Weighted_F1,Macro_F1,Specificity,FPR,TP,TN,FP,FN,Train_Time_Sec
+Web Phishing,Logistic Regression (Scaled),Logistic Regression,True,True,0.9506,0.9361,0.0144,0.9392,0.9326,0.9359,0.9361,0.9361,0.9396,0.0604,1066,1074,69,77,0.25
+Web Phishing,"KNN (k=5, Scaled)",KNN,True,True,0.9567,0.9396,0.0171,0.9539,0.9239,0.9387,0.9396,0.9396,0.9554,0.0446,1056,1092,51,87,0.011
+Web Phishing,Decision Tree (depth=10),Decision Tree,False,True,0.9792,0.9374,0.0418,0.9401,0.9344,0.9373,0.9374,0.9374,0.9405,0.0595,1068,1075,68,75,0.3
+Web Phishing,Random Forest (100 trees),Random Forest,False,True,1.0,0.9593,0.0407,0.9549,0.9641,0.9595,0.9593,0.9593,0.9545,0.0455,1102,1091,52,41,0.912

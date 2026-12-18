@@ -1,0 +1,9 @@
+Dataset,Model,Model_Family,Scaled,Is_Primary,Train_Accuracy,Test_Accuracy,Overfit_Gap,Precision,Recall,F1_Score,Weighted_F1,Macro_F1,Specificity,FPR,TP,TN,FP,FN,Train_Time_Sec
+Network Intrusion,Logistic Regression (Unscaled),Logistic Regression,False,False,0.7212,0.722,-0.0008,0.6581,0.0228,0.0441,0.6144,0.4407,0.9954,0.0046,77,8587,40,3296,13.472
+Network Intrusion,Logistic Regression (Scaled),Logistic Regression,True,True,0.7604,0.7679,-0.0076,0.7816,0.2419,0.3695,0.7205,0.6136,0.9736,0.0264,816,8399,228,2557,2.112
+Network Intrusion,"KNN (k=3, Scaled)",KNN,True,False,0.8424,0.7337,0.1087,0.5347,0.4038,0.4601,0.7212,0.6417,0.8626,0.1374,1362,7442,1185,2011,0.03
+Network Intrusion,"KNN (k=5, Scaled)",KNN,True,True,0.8134,0.7507,0.0627,0.5886,0.375,0.4582,0.7313,0.6481,0.8975,0.1025,1265,7743,884,2108,0.028
+Network Intrusion,Decision Tree (depth=5),Decision Tree,False,False,0.7796,0.7847,-0.0052,0.9055,0.2615,0.4058,0.7385,0.6372,0.9893,0.0107,882,8535,92,2491,1.145
+Network Intrusion,Decision Tree (depth=10),Decision Tree,False,True,0.789,0.7845,0.0045,0.8716,0.2736,0.4165,0.741,0.6422,0.9842,0.0158,923,8491,136,2450,2.243
+Network Intrusion,Decision Tree (Unconstrained),Decision Tree,False,False,0.9791,0.698,0.2811,0.4634,0.4705,0.4669,0.6987,0.6281,0.7869,0.2131,1587,6789,1838,1786,6.949
+Network Intrusion,Random Forest (100 trees),Random Forest,False,True,0.9784,0.7422,0.2362,0.5602,0.386,0.4571,0.7259,0.644,0.8815,0.1185,1302,7605,1022,2071,7.813
