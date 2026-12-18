@@ -43,9 +43,7 @@ PAI_Semester_Project/
 │   └── PAI_Project_Report.pdf
 ├── main.py
 ├── requirements.txt
-├── README.md
-├── VIVA_PREPARATION.md
-└── .gitignore
+└── README.md
 ```
 
 ## How to Run on Windows (Terminal or VS Code)
